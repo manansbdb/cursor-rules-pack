@@ -1,0 +1,17 @@
+---
+description: Documentation style / Estilo de documentação
+globs:
+  - "**/*.md"
+---
+
+# Docs / Documentação
+
+## English
+- Keep README bilingual when the project targets PT+EN audiences.
+- Document how to run, test, and configure.
+- Link to SUPPORT / funding only where appropriate.
+
+## Português
+- Mantém README bilingue quando o público é PT+EN.
+- Documenta como correr, testar e configurar.
+- Liga a SUPPORT / funding apenas quando fizer sentido.

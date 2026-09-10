@@ -1,0 +1,18 @@
+---
+description: Testing guidance / Orientação de testes
+globs:
+  - "**/*.{test,spec}.{ts,tsx,js,jsx,py}"
+  - "**/tests/**"
+---
+
+# Testing / Testes
+
+## English
+- Add or update tests with behavior changes.
+- Prefer deterministic tests; avoid flaky sleeps when possible.
+- Name tests by behavior, not implementation detail.
+
+## Português
+- Adiciona ou atualiza testes com mudanças de comportamento.
+- Prefere testes determinísticos; evita sleeps frágeis quando possível.
+- Nomeia testes pelo comportamento, não pelo detalhe de implementação.

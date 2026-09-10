@@ -1,0 +1,18 @@
+---
+description: Engineering standards / Normas de engenharia
+alwaysApply: true
+---
+
+# Engineering / Engenharia
+
+## English
+- Prefer small, reviewable diffs.
+- Do not commit secrets; use env vars and `.env.example`.
+- Match existing style; avoid drive-by refactors.
+- Explain trade-offs when proposing architecture changes.
+
+## Português
+- Prefere diffs pequenos e fáceis de rever.
+- Não faças commit de segredos; usa env vars e `.env.example`.
+- Segue o estilo existente; evita refactors laterais.
+- Explica trade-offs ao propor mudanças de arquitetura.
